@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarkFly - 快到起飞的 Markdown 编辑器</title>
+    <meta name="description" content="MarkFly 是一款基于 Tauri + Vue + ByteMD 构建的现代化跨平台 Markdown 编辑器，启动速度 < 2秒，内存占用 < 100MB">
+    <meta name="keywords" content="Markdown编辑器, 跨平台, Tauri, Vue, 高性能, MarkFly">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://markfly.github.io/">
+    <meta property="og:title" content="MarkFly - 快到起飞的 Markdown 编辑器">
+    <meta property="og:description" content="现代化跨平台 Markdown 编辑器，启动速度 < 2秒，内存占用 < 100MB">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://markfly.github.io/">
+    <meta property="twitter:title" content="MarkFly - 快到起飞的 Markdown 编辑器">
+    <meta property="twitter:description" content="现代化跨平台 Markdown 编辑器，启动速度 < 2秒，内存占用 < 100MB">
+    
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/logo.png" alt="MarkFly" class="logo">
+                <span>MarkFly</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">首页</a>
+                <a href="#features" class="nav-link">特性</a>
+                <a href="#download" class="nav-link">下载</a>
+                <a href="#github" class="nav-link">GitHub</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">快到起飞的</span>
+                    <br>Markdown 编辑器
+                </h1>
+                <p class="hero-description">
+                    MarkFly 是一款基于 Tauri + Vue + ByteMD 构建的现代化跨平台 Markdown 编辑器，
+                    启动速度 &lt; 2秒，内存占用 &lt; 100MB，让你专注于创作而非等待。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        立即下载
+                    </a>
+                    <a href="https://github.com/jwangkun/MarkFly" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-github"></i>
+                        查看源码
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/screenshot.png" alt="MarkFly 应用预览" class="app-preview">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">核心特性</h2>
+                <p class="section-description">为什么选择 MarkFly？</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>极致性能</h3>
+                    <p>基于 Rust + Tauri 构建，启动速度 &lt; 2秒，内存占用 &lt; 100MB</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>跨平台支持</h3>
+                    <p>完美支持 Windows、macOS、Linux 三大操作系统</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>实时预览</h3>
+                    <p>分屏实时预览，所见即所得的写作体验</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>语法高亮</h3>
+                    <p>支持 180+ 编程语言的代码高亮显示</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>图表支持</h3>
+                    <p>内置 Mermaid 流程图、时序图等图表渲染</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>安全隐私</h3>
+                    <p>本地优先，所有文档默认保存在本地，无网络权限</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">立即下载</h2>
+                <p class="section-description">选择适合您系统的版本</p>
+            </div>
+            
+            <div class="download-grid">
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-windows"></i>
+                    </div>
+                    <h3>Windows</h3>
+                    <div class="download-links">
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_x64-setup.exe" class="download-btn">
+                            <i class="fas fa-download"></i>
+                            .exe (4.25 MB)
+                        </a>
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_x64_en-US.msi" class="download-btn secondary">
+                            .msi (5.34 MB)
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>macOS</h3>
+                    <div class="download-links">
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_x64.dmg" class="download-btn">
+                            <i class="fas fa-download"></i>
+                            Intel (5.65 MB)
+                        </a>
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_aarch64.dmg" class="download-btn secondary">
+                            Apple Silicon (5.57 MB)
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <h3>Linux</h3>
+                    <div class="download-links">
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_amd64.AppImage" class="download-btn">
+                            <i class="fas fa-download"></i>
+                            AppImage (78.4 MB)
+                        </a>
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly_0.0.1_amd64.deb" class="download-btn secondary">
+                            .deb (5.38 MB)
+                        </a>
+                        <a href="https://github.com/jwangkun/MarkFly/releases/download/v0.0.1/MarkFly-0.0.1-1.x86_64.rpm" class="download-btn secondary">
+                            .rpm (5.38 MB)
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="version-info">
+                <p>当前版本: v0.0.1 (2025-09-03) | 
+                <a href="https://github.com/jwangkun/MarkFly/releases">查看更新日志</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                    <img src="assets/logo.png" alt="MarkFly" class="logo">
+                    <span>MarkFly</span>
+                </div>
+                    <p>快到起飞的 Markdown 编辑器</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#features">特性</a></li>
+                        <li><a href="#download">下载</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>开源项目</h4>
+                    <ul>
+                        <li><a href="https://github.com/jwangkun/MarkFly" target="_blank">GitHub 仓库</a></li>
+                        <li><a href="https://github.com/jwangkun/MarkFly/issues" target="_blank">问题反馈</a></li>
+                        <li><a href="https://github.com/jwangkun/MarkFly/blob/main/README.md" target="_blank">使用文档</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><a href="https://github.com/jwangkun/MarkFly/discussions" target="_blank">社区讨论</a></li>
+                        <li><a href="mailto:contact@markfly.com">邮件联系</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 MarkFly. 开源项目，遵循 MIT 许可证。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
